@@ -1,0 +1,23 @@
+name: 文档或使用问题
+description: 反馈页面错误、链接失效或使用中发生的问题
+title: "[问题] "
+body:
+  - type: markdown
+    attributes:
+      value: 页面公开可见，请用最小虚构示例复现。不要上传真实书稿、密钥、含个人信息的截图或敏感安全细节。
+  - type: input
+    id: where
+    attributes:
+      label: 页面链接或软件版本及设备
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 做了哪些操作？实际发生了什么？
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望看到什么？

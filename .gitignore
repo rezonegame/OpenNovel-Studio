@@ -1,0 +1,12 @@
+node_modules/
+dist/
+target/
+.env*
+*.key
+*.pem
+*.ons.zip
+*.ons.json
+studio.json
+chapters/
+revisions/
+work/
