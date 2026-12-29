@@ -13,7 +13,7 @@
 | 给读者看正文 | 导出全书 Markdown |
 | 保留一个分支继续修改 | 另存副本 |
 
-应用下载 ZIP 和作品 ZIP 用途不同。作品 ZIP 内含 studio.json 和 chapters 下的 Markdown 章节。单独导入 Markdown 无法恢复批注、关系和历史。
+Windows 单文件可独立存放，移动程序不会带走书架。作品 ZIP 内含 studio.json 和 chapters 下的 Markdown 章节。单独导入 Markdown 无法恢复批注、关系和历史。
 
 ## 升级前后
 

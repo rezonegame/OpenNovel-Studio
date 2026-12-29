@@ -1,12 +1,12 @@
-# OpenNovel Studio 1.0 RC 2 使用手册
+# OpenNovel Studio 1.1 Beta 1 使用手册
 
-[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.0.0-rc.2) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.0.0-rc.2/OpenNovel-Manual-1.0.0-rc.2.html)
+[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.1.0-beta.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.1.0-beta.1/OpenNovel-Manual-1.1.0-beta.1.html)
 
 ## 第一次打开
 
-Windows x64 用户完整解压桌面包，保留 app 目录和 DLL，双击 OpenNovel.exe。此版本尚未签名，需要 WebView2。遇到系统阻止时请核实来源，也可以换用便携版。
+Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用户目录展开和校验运行资源，不必在 EXE 旁保留文件夹。此版本尚未签名，需要 WebView2。遇到系统阻止时请核实来源，也可以换用便携版。
 
-便携版解压后，把 OpenNovel.html 放到固定位置，用桌面版 Edge 或 Chrome 打开。两个版本的书架独立，使用作品包 ZIP 交换书稿。建议先用示例或手稿副本试写。
+把下载的 Portable.html 文件放到固定位置，用桌面版 Edge 或 Chrome 打开。两个版本的书架独立，使用作品包 ZIP 交换书稿。建议先用示例或手稿副本试写。
 
 首次打开可用《潮汐邮局》练习。若已在写其他书，选择「作品 → 打开练习稿」。新建自己的书用「作品 → 新建空白作品」。有现成书稿时，选「导入 ZIP 或 MD」，单个 Markdown 文件按一章导入。
 
@@ -15,9 +15,9 @@ Windows x64 用户完整解压桌面包，保留 app 目录和 DLL，双击 Open
 <!-- new -->
 ## 动手试一遍
 
-1. 在「议题与技能」手写两句材料，再带入正文选文。检查新材料是否追加到了末尾。编辑回复后按 Esc，取消丢弃，再决定是否收录。
-2. 先选第三步再选第一步，核对委托按流程从上向下执行。逐条选择要收录的内容。议题结案后，重开才能再委托。
-3. 试一次错误导入后选择正确模板。拆开半句话，导出作品包、恢复副本后再合章，检查断句处和批注。
+1. Windows 先逐本备份，退出旧窗口，把 EXE 放在独立文件夹中打开。调整窗口大小，写两句并等到「已保存到本机」。关闭后只移动 EXE，重新打开检查书架。
+2. 在「作品」导出作品包 ZIP。在便携版选择「作品 → 备份核验与恢复」，选择 ZIP 后恢复为独立副本。核对末章、批注和议题。
+3. 便携 HTML 请放在固定路径使用。想在不同电脑写作，带上作品包和另行导出的个人技能模板。
 <!-- end -->
 
 ## 先写一句，也可以先排场景
