@@ -1,6 +1,6 @@
-# OpenNovel Studio 1.1 Beta 1 使用手册
+# OpenNovel Studio 1.2 Beta 1 使用手册
 
-[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.1.0-beta.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.1.0-beta.1/OpenNovel-Manual-1.1.0-beta.1.html)
+[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.2.0-beta.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.2.0-beta.1/OpenNovel-Manual-1.2.0-beta.1.html)
 
 ## 第一次打开
 
@@ -15,9 +15,9 @@ Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用�
 <!-- new -->
 ## 动手试一遍
 
-1. Windows 先逐本备份，退出旧窗口，把 EXE 放在独立文件夹中打开。调整窗口大小，写两句并等到「已保存到本机」。关闭后只移动 EXE，重新打开检查书架。
-2. 在「作品」导出作品包 ZIP。在便携版选择「作品 → 备份核验与恢复」，选择 ZIP 后恢复为独立副本。核对末章、批注和议题。
-3. 便携 HTML 请放在固定路径使用。想在不同电脑写作，带上作品包和另行导出的个人技能模板。
+1. 写一段，点底部「目录」和「资料」分别收起侧栏。切到「专注」，继续输入并查看保存提示。按 Esc 回到工作台。
+2. 从底栏的字体与字号入口调整稿纸、字体、字号、行距和版心。回到正文，重开后检查本机偏好。
+3. 缩小窗口，交替打开目录和资料。按 Ctrl + J 回到最近章节。选一句，打开议题与技能，核对问题和想交给助手的材料。
 <!-- end -->
 
 ## 先写一句，也可以先排场景
