@@ -1,23 +1,23 @@
 # OpenNovel Studio · 小说写作工作室
 
-**1.4 RC 1　公开测试版**
+**1.5.0　正式版**
 
 写到第三章，你让沈青说出了船票的秘密。她什么时候知道的？选中这句话，打开线索簿，沿着已登记的引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
 
 OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以先在画板上排一场戏。书稿保存在本机，断网可写，无需账号，AI 默认关闭。
 
 <!-- update -->
-按 Ctrl + J，可以看到今天写了多少、删去多少，也能回到因改稿而需要复核的引文。删掉一段不合适的对白，同样是今天的进展。
+把光标停在拿不准的那一句，按 F1 打开「创作导航」。从这里可以回到停笔处、请技能帮忙核对、准备试读、比较最近交付稿，也能下载和验证完整备份。每一步都由作者选择。
 <!-- end -->
 
 | 下载 | 适用环境 | 启动方法 |
 | --- | --- | --- |
-| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.4.0-rc.1/OpenNovel-Studio-1.4.0-rc.1-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
-| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.4.0-rc.1/OpenNovel-Studio-1.4.0-rc.1-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
+| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Studio-1.5.0-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
+| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Studio-1.5.0-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
 
 Windows 程序尚未签名。程序和离线手册可分别下载。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
 
-[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.4.0-rc.1) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.4.0-rc.1/OpenNovel-Manual-1.4.0-rc.1.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
+[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.0) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Manual-1.5.0.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
 
 > 初次使用建议从《潮汐邮局》开始。换设备、移动 HTML、清理浏览器数据或升级前，请在「作品」中逐本导出作品包 ZIP。
 
@@ -25,12 +25,12 @@ Windows 程序尚未签名。程序和离线手册可分别下载。请从表中
 
 ## 从写下一句到交出全稿
 
-- **接着写**　按 Ctrl + J 找回最近动笔的章节和未处理批注。按 Ctrl + F 查原句，可限定到光标处。
-- **与助手协作**　在「议题与技能」里选择步骤，核对材料后逐项委托。回复由你决定是否收录，协作设置可查看本次请求记录。
+- **接着写**　按 F1 打开创作导航，按 Ctrl + J 查看最近动笔、增删数字和待复核引文。按 Ctrl + F 查原句，可限定到光标处。
+- **与助手协作**　在「议题与技能」里选择步骤，核对材料后逐项委托。用编号接力对比多份外部回答，逐份决定是否收录，协作设置可查看本次请求记录。
 - **给读者和编辑不同的稿子**　用「限读与回读」限定试读范围，用「修订与交付」导出 Markdown、TXT、DOCX 或 EPUB 净稿。
 - **换设备继续写**　在「作品 → 备份核验与恢复」检查下载的作品 ZIP，比较章节差异，再恢复为独立副本。
 
-[1.4 RC 1 发行说明与已知限制](docs/RELEASE-1.4.0-rc.1.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
+[1.5.0 发行说明与已知限制](docs/RELEASE-1.5.0.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
 
 ## 用《潮汐邮局》试写一章
 
