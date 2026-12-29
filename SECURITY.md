@@ -1,0 +1,14 @@
+# 下载核验与隐私
+
+请从 [OpenNovel Studio 0.5 Beta 1 发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1) 下载程序，并保存 [SHA256SUMS.txt](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v0.5.0-beta.1/SHA256SUMS.txt)。Windows 可在下载目录打开 PowerShell，按需运行下面的命令。
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\OpenNovel-Studio-0.5.0-beta.1-Windows-x64.zip
+Get-FileHash -Algorithm SHA256 -LiteralPath .\OpenNovel-Studio-0.5.0-beta.1-Portable.zip
+```
+
+逐字符比对对应文件名的校验值，字母大小写可以忽略。如果不一致，请停止使用并从发行页重新下载。校验值用于比对下载内容。此版 Windows 应用未做代码签名，遇到系统阻止请先核对来源，也可使用便携版。
+
+书架和作品文件留在本机。启用可选 AI 后，明确发送的材料会交给配置的服务。请检查接收方和发送预览。完整作品包包含私人材料，请妥善保存。
+
+[公开反馈](https://github.com/rezonegame/OpenNovel-Studio/issues/new/choose) 请使用最小虚构示例。请勿公开提交凭据、未发表书稿、私人截图或可被滥用的安全细节。
