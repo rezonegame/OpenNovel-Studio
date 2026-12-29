@@ -1,6 +1,6 @@
 # OpenNovel Studio · 小说写作工作室
 
-**0.5 Beta 1　首个公开测试版**
+**1.0 RC 1　候选版公开测试**
 
 写到第三章，你让沈青说出了船票的秘密。她什么时候知道的？选中这句话，打开线索簿，沿着已登记的引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
 
@@ -8,16 +8,25 @@ OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以
 
 | 下载 | 适用环境 | 启动方法 |
 | --- | --- | --- |
-| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v0.5.0-beta.1/OpenNovel-Studio-0.5.0-beta.1-Windows-x64.zip) | Windows x64，需要 WebView2 | 完整解压，运行 `OpenNovel.exe` |
-| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v0.5.0-beta.1/OpenNovel-Studio-0.5.0-beta.1-Portable.zip) | 桌面版 Edge 或 Chrome | 解压，用浏览器打开 `OpenNovel.html` |
+| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.0.0-rc.1/OpenNovel-Studio-1.0.0-rc.1-Windows-x64.zip) | Windows x64，需要 WebView2 | 完整解压，运行 `OpenNovel.exe` |
+| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.0.0-rc.1/OpenNovel-Studio-1.0.0-rc.1-Portable.zip) | 桌面版 Edge 或 Chrome | 解压，用浏览器打开 `OpenNovel.html` |
 
-Windows 程序尚未签名。两个 ZIP 都附有中文说明。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
+Windows 程序尚未签名。两个 ZIP 都附有离线图文手册 Guide.html。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
 
-[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v0.5.0-beta.1/OpenNovel-Manual-0.5.0-beta.1.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
+[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.0.0-rc.1) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.0.0-rc.1/OpenNovel-Manual-1.0.0-rc.1.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
 
 > 公测期间请先用练习稿或书稿副本。换设备、移动 HTML、清理浏览器数据或升级前，请在「作品」中逐本导出作品包 ZIP。
 
 ![《潮汐邮局》的写作页，左侧选章，中间写稿，右侧保留本章议题与关联资料](docs/manual/writing.png)
+
+## 这次公测，欢迎试试这四件事
+
+- **接着写**　按 Ctrl + J 找回最近动笔的章节和未处理批注。按 Ctrl + F 查原句，可限定到光标处。
+- **与助手协作**　在「议题与技能」里选择步骤，核对材料后逐项委托。回复由你决定是否收录，协作设置可查看本次请求记录。
+- **给读者和编辑不同的稿子**　用「限读与回读」限定试读范围，用「修订与交付」导出 Markdown、TXT、DOCX 或 EPUB 净稿。
+- **换设备继续写**　在「作品 → 备份核验与恢复」检查下载的作品 ZIP，比较章节差异，再恢复为独立副本。
+
+[1.0 RC 1 发行说明与已知限制](docs/RELEASE-1.0-RC1.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
 
 ## 用《潮汐邮局》试写一章
 
