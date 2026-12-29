@@ -1,6 +1,6 @@
-# OpenNovel Studio 1.3 Beta 1 使用手册
+# OpenNovel Studio 1.4 RC 1 使用手册
 
-[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.3.0-beta.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.3.0-beta.1/OpenNovel-Manual-1.3.0-beta.1.html)
+[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.4.0-rc.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.4.0-rc.1/OpenNovel-Manual-1.4.0-rc.1.html)
 
 ## 第一次打开
 
@@ -15,9 +15,9 @@ Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用�
 <!-- new -->
 ## 动手试一遍
 
-1. 在《潮汐邮局》选中「先看了一眼她的手」，打开「议题与技能」，用一个流程新建议题。核对原文与步骤。屏幕上的原文不会因此自动变成发送材料。
-2. 在「外部回答与可选助手」手填本轮材料，打开「编号接力」。检查预览，复制或导出任务，交给自己选择的助手。不要把私人回读单当成任务发出。
-3. 将两份带同一编号的回答带回，比较依据，试着改写一份后只收录这一份。对照本步记录，确认正文没有变化。其他题的编号会被拒收。纯文本可手动核对。
+1. 在本机副本写「甲乙丙」，把中间一字换成两字。打开「接着写」，检查新增、删去和净增。关闭重开，看数字是否还在。
+2. 选一句，给它留批注或在议题中引用。改动这句后通过「接着写」检查引文复核。不能唯一确认原处时只返回章节，由作者决定如何处理。
+3. 换到别的作品，再回原稿。检查两份统计各自独立。用作品包恢复一份副本，查看它的记录。
 <!-- end -->
 
 ## 先写一句，也可以先排场景
