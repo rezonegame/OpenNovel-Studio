@@ -1,23 +1,24 @@
 # OpenNovel Studio · 小说写作工作室
 
-**1.5.0　正式版**
+**1.5.1　正式版**
 
 写到第三章，你让沈青说出了船票的秘密。她什么时候知道的？选中这句话，打开线索簿，沿着已登记的引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
 
 OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以先在画板上排一场戏。书稿保存在本机，断网可写，无需账号，AI 默认关闭。
 
 <!-- update -->
-把光标停在拿不准的那一句，按 F1 打开「创作导航」。从这里可以回到停笔处、请技能帮忙核对、准备试读、比较最近交付稿，也能下载和验证完整备份。每一步都由作者选择。
+Windows 版新增签名升级、备份后自动安装重启和一键回退。协作设置支持选择服务、查询模型和单独测试连接。首次从 1.5.0 或更早版本升级，请先备份作品和个人技能，关闭旧窗口，下载并运行新版 EXE。
 <!-- end -->
 
 | 下载 | 适用环境 | 启动方法 |
 | --- | --- | --- |
-| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Studio-1.5.0-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
-| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Studio-1.5.0-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
+| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
+| [签名升级包](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Windows-x64.onsu) | 已有支持签名更新的旧版 Windows 工作室 | 在「版本与更新」中导入，首次安装请选择 EXE |
+| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
 
-Windows 程序尚未签名。程序和离线手册可分别下载。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
+升级包已签名。首次下载的 EXE 未做 Windows 代码签名。程序和离线手册可分别下载。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
 
-[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.0) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Manual-1.5.0.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
+[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.1) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Manual-1.5.1.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
 
 > 初次使用建议从《潮汐邮局》开始。换设备、移动 HTML、清理浏览器数据或升级前，请在「作品」中逐本导出作品包 ZIP。
 
@@ -30,7 +31,7 @@ Windows 程序尚未签名。程序和离线手册可分别下载。请从表中
 - **给读者和编辑不同的稿子**　用「限读与回读」限定试读范围，用「修订与交付」导出 Markdown、TXT、DOCX 或 EPUB 净稿。
 - **换设备继续写**　在「作品 → 备份核验与恢复」检查下载的作品 ZIP，比较章节差异，再恢复为独立副本。
 
-[1.5.0 发行说明与已知限制](docs/RELEASE-1.5.0.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
+[1.5.1 发行说明与已知限制](docs/RELEASE-1.5.1.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
 
 ## 用《潮汐邮局》试写一章
 

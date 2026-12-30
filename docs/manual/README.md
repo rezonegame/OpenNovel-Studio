@@ -1,10 +1,10 @@
-# OpenNovel Studio 1.5.0 使用手册
+# OpenNovel Studio 1.5.1 使用手册
 
-[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.0) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.0/OpenNovel-Manual-1.5.0.html)
+[返回首页](../../README.md) · [下载程序](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.1) · [下载离线图文版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Manual-1.5.1.html)
 
 ## 第一次打开
 
-Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用户目录展开和校验运行资源，不必在 EXE 旁保留文件夹。此版本尚未签名，需要 .NET Framework 4.8 和 WebView2。遇到系统阻止时请核实来源，也可以换用便携版。
+Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用户目录展开和校验运行资源，不必在 EXE 旁保留文件夹。EXE 未做 Windows 代码签名，需要 .NET Framework 4.8 和 WebView2。遇到系统阻止时请核实来源，也可以换用便携版。
 
 把下载的 Portable.html 文件放到固定位置，用桌面版 Edge 或 Chrome 打开。两个版本的书架独立，使用作品包 ZIP 交换书稿。建议先用示例或手稿副本试写。
 
@@ -23,11 +23,19 @@ Windows x64 用户只需下载一个 EXE，双击运行。程序会在本机用�
 <!-- new -->
 ## 动手试一遍
 
-1. 在《潮汐邮局》第一章选中「先看了一眼她的手」，按 Ctrl + M 写下疑问。按 F1 查看待决定的批注数，转到「用技能核对」。先自己找一句依据，再决定是否把选文带入材料。
-2. 使用编号接力比较外部回答，或直接写下你的判断。按 Ctrl + J 看今天的改写与待复核引文。可选助手默认关闭，开启后要确认才会发送。
-3. 从导航准备范围有限的试读。给编辑时选择「检查净稿」。导出后改一句，再打开导航看最近交付范围内的变化。
-4. 下载本书 ZIP，在导航里选回刚下载的文件，核对是否与当前稿一致。换机时恢复为独立副本。请勿把这份含私人资料的 ZIP 交给读者。
+1. 点底栏「版本与更新」。默认只在你点「检查更新」时查询 GitHub，也可开启启动检查。查询只读取公开发行信息。可以同时查看测试版。
+2. Windows 用户今后发现新正式版，点「下载并验签」，或导入对应的 .onsu 文件。软件会核对产品、平台、正式版通道、版本号、签名和内容摘要。当前版本的包不能重复安装。
+3. 关闭其他窗口，另存临时回答。确认安装后，程序保存当前稿，备份本机书架和个人技能，再自动切换并重启。以后继续双击原来的 EXE。若签名包损坏或首次启动未完成，下次启动会尝试恢复可用版本。
+4. 安装过签名包后，可在同一入口点「回退到…并重启」。回退只切换程序，最新书稿仍在。切换前请另存重要作品，以防旧版不认识新字段。
+5. 打开「协作设置」，按需启用助手。可以选 Ollama、LM Studio、OpenAI、DeepSeek 或填写兼容 Chat Completions 的完整地址。先填密钥（本机按需），再刷新模型或手填模型名。「测试连接」仅提交模型名和「请只回复 OK」，可能计费。服务需允许跨域。密钥仅本次窗口有效，换地址或停用时清空。
+6. 选中正文点「/ 助手」，预览材料后再发。使用技能时按需勾选步骤，逐条决定是否采纳。也可继续用编号任务与外部助手协作。
 <!-- end -->
+
+## 备份和限制
+
+Windows 自动备份在 %LOCALAPPDATA%\OpenNovelStudio\Updates\初装版本号\Backups。外层 ZIP 未加密，含归档作品。解压后按书架.json 的顺序查找编号作品 ZIP，带 -previous 的是上次保存稿。可在书架中恢复为副本。skills 目录里的 .skill.json 可逐个导入技能库。请把重要备份另存到其他设备。
+
+Windows x64 需要 .NET Framework 4.8 和 WebView2。.onsu 使用 OpenNovel 独立密钥签名，EXE 本身未做 Windows 代码签名。首次安装请核对 SHA256SUMS.txt。便携 HTML 与测试版仍手动更新，移动 HTML 前请导出各本作品。
 
 ## 先写一句，也可以先排场景
 
