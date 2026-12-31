@@ -1,24 +1,24 @@
 # OpenNovel Studio · 小说写作工作室
 
-**2.5.0　正式版**
+**3.0.0　正式版**
 
 沈青说出了船票的秘密。她什么时候知道的？选中这句话，在故事副本里打开「故事记录」，沿着引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
 
 OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以先在画板上排一场戏。书稿保存在本机，断网可写，无需账号，AI 默认关闭。
 
 <!-- update -->
-从一句灵感写到第二次交稿。现在可以试写两种走向，分清作者知道、人物相信和读者已读到的内容，再让技能带着选定的引文逐步核对。AI 默认关闭。每次发送前都能看清材料，改稿由你逐处确认。1.5.1 用户升级前请先备份书稿和个人技能。
+写到第 396 章，怎样知道沈青能不能用那把剑？在「世界状态」按故事时点查交接、使用、损坏和修复，再回到依据。写完一章，可以手填经历、带走编号任务或让助手提出候选。作者逐条核实，确认后才进入档案。
 <!-- end -->
 
 | 下载 | 适用环境 | 启动方法 |
 | --- | --- | --- |
-| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
-| [签名升级包](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Windows-x64.onsu) | 已有支持签名更新的旧版 Windows 工作室 | 在「版本与更新」中导入，首次安装请选择 EXE |
-| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
+| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.0.0/OpenNovel-Studio-3.0.0-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
+| [签名升级包](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.0.0/OpenNovel-Studio-3.0.0-Windows-x64.onsu) | 已有支持签名更新的旧版 Windows 工作室 | 在「版本与更新」中导入，首次安装请选择 EXE |
+| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.0.0/OpenNovel-Studio-3.0.0-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
 
 升级包已签名。首次下载的 EXE 未做 Windows 代码签名。程序和离线手册可分别下载。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
 
-[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v2.5.0) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Manual-2.5.0.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
+[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v3.0.0) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.0.0/OpenNovel-Manual-3.0.0.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
 
 > 初次使用建议从《潮汐邮局》开始。换设备、移动 HTML、清理浏览器数据或升级前，请在「作品」中逐本导出作品包 ZIP。
 
@@ -31,7 +31,7 @@ OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以
 - **给读者和编辑不同的稿子**　用「限读与回读」限定试读范围，用「修订与交付」导出 Markdown、TXT、DOCX 或 EPUB 净稿。
 - **换设备继续写**　在「作品 → 备份核验与恢复」检查下载的作品 ZIP，比较章节差异，再恢复为独立副本。
 
-[2.5.0 发行说明与已知限制](docs/RELEASE-2.5.0.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
+[3.0.0 发行说明与已知限制](docs/RELEASE-3.0.0.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
 
 ## 用《潮汐邮局》试写一章
 
