@@ -1,24 +1,24 @@
 # OpenNovel Studio · 小说写作工作室
 
-**1.5.1　正式版**
+**2.5.0　正式版**
 
-写到第三章，你让沈青说出了船票的秘密。她什么时候知道的？选中这句话，打开线索簿，沿着已登记的引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
+沈青说出了船票的秘密。她什么时候知道的？选中这句话，在故事副本里打开「故事记录」，沿着引文回到前文，看看她当时知道了什么，又有哪些事只是她的猜测。
 
 OpenNovel Studio 面向中文小说作者。你可以直接写正文，也可以先在画板上排一场戏。书稿保存在本机，断网可写，无需账号，AI 默认关闭。
 
 <!-- update -->
-Windows 版新增签名升级、备份后自动安装重启和一键回退。协作设置支持选择服务、查询模型和单独测试连接。首次从 1.5.0 或更早版本升级，请先备份作品和个人技能，关闭旧窗口，下载并运行新版 EXE。
+从一句灵感写到第二次交稿。现在可以试写两种走向，分清作者知道、人物相信和读者已读到的内容，再让技能带着选定的引文逐步核对。AI 默认关闭。每次发送前都能看清材料，改稿由你逐处确认。1.5.1 用户升级前请先备份书稿和个人技能。
 <!-- end -->
 
 | 下载 | 适用环境 | 启动方法 |
 | --- | --- | --- |
-| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
-| [签名升级包](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Windows-x64.onsu) | 已有支持签名更新的旧版 Windows 工作室 | 在「版本与更新」中导入，首次安装请选择 EXE |
-| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Studio-1.5.1-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
+| [Windows x64 桌面版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Windows-x64.exe) | Windows x64，需 .NET Framework 4.8 和 WebView2 | 双击下载的 EXE |
+| [签名升级包](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Windows-x64.onsu) | 已有支持签名更新的旧版 Windows 工作室 | 在「版本与更新」中导入，首次安装请选择 EXE |
+| [单 HTML 便携版](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Studio-2.5.0-Portable.html) | 桌面版 Edge 或 Chrome | 固定路径后用浏览器打开 HTML |
 
 升级包已签名。首次下载的 EXE 未做 Windows 代码签名。程序和离线手册可分别下载。请从表中选择一个版本，GitHub 自动生成的 Source code 压缩包只含公开资料。
 
-[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v1.5.1) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v1.5.1/OpenNovel-Manual-1.5.1.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
+[发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v2.5.0) · [在线使用手册](docs/manual/README.md) · [下载离线图文手册](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v2.5.0/OpenNovel-Manual-2.5.0.html) · [备份与恢复](docs/UPGRADE.md) · [核对下载文件](SECURITY.md)
 
 > 初次使用建议从《潮汐邮局》开始。换设备、移动 HTML、清理浏览器数据或升级前，请在「作品」中逐本导出作品包 ZIP。
 
@@ -31,7 +31,7 @@ Windows 版新增签名升级、备份后自动安装重启和一键回退。协
 - **给读者和编辑不同的稿子**　用「限读与回读」限定试读范围，用「修订与交付」导出 Markdown、TXT、DOCX 或 EPUB 净稿。
 - **换设备继续写**　在「作品 → 备份核验与恢复」检查下载的作品 ZIP，比较章节差异，再恢复为独立副本。
 
-[1.5.1 发行说明与已知限制](docs/RELEASE-1.5.1.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
+[2.5.0 发行说明与已知限制](docs/RELEASE-2.5.0.md) · [旧版 0.5 Beta 1](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v0.5.0-beta.1)
 
 ## 用《潮汐邮局》试写一章
 
@@ -43,7 +43,7 @@ Windows 版新增签名升级、备份后自动安装重启和一键回退。协
 
 本地练习可以独立使用。想要另一种看法时，可自行配置兼容的 AI 服务。发送前核对材料和接收方，收到建议后由你决定是否采纳。线索簿按作者登记的引文查询，无法自动判断人物是否说谎。
 
-每章正文保存为 Markdown，章序、关系、批注和线索等保存在作品包的 JSON 中。交给读者时请导出全书 Markdown 并检查正文，完整 ZIP 含私人材料。
+每章正文保存为 Markdown，章序、关系、批注和线索等保存在作品包的 JSON 中。给读者请在「修订与交付」预览并导出 TXT、Markdown、DOCX 或 EPUB。作品 ZIP 和私人换机包包含未公开材料。
 
 ## 问题与建议
 
