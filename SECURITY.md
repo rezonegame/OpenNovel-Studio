@@ -1,10 +1,10 @@
 # 下载核验与隐私
 
-请从 [OpenNovel Studio 3.1.1 发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v3.1.1) 下载程序，并保存 [SHA256SUMS.txt](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.1.1/SHA256SUMS.txt)。Windows 可在下载目录打开 PowerShell，按需运行下面的命令。
+请从 [OpenNovel Studio 3.2.0 发行页](https://github.com/rezonegame/OpenNovel-Studio/releases/tag/v3.2.0) 下载程序，并保存 [SHA256SUMS.txt](https://github.com/rezonegame/OpenNovel-Studio/releases/download/v3.2.0/SHA256SUMS.txt)。Windows 可在下载目录打开 PowerShell，按需运行下面的命令。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath .\OpenNovel-Studio.exe
-Get-FileHash -Algorithm SHA256 -LiteralPath .\OpenNovel-Studio-3.1.1-Portable.html
+Get-FileHash -Algorithm SHA256 -LiteralPath .\OpenNovel-Studio-3.2.0-Portable.html
 ```
 
 逐字符比对对应文件名的校验值，字母大小写可以忽略。如果不一致，请停止使用并从发行页重新下载。校验值用于比对下载内容。此版 Windows 应用未做代码签名，遇到系统阻止请先核对来源，也可使用便携版。
