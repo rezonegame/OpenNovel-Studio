@@ -1,0 +1,68 @@
+name: Studio release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Stable version without v
+        required: true
+      candidate:
+        description: Approved SHA-256 of the tested three-file inventory
+        required: true
+      mode:
+        type: choice
+        options: [verify, sign-and-publish, publish-signed]
+        default: verify
+permissions:
+  contents: write
+concurrency: studio-public-release
+jobs:
+  release:
+    if: github.repository == 'rezonegame/OpenNovel-Studio' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: studio-release
+    env:
+      V: ${{ inputs.version }}
+      ID: ${{ inputs.candidate }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Fetch the approved draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          set -eu
+          [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ && "$ID" =~ ^[a-f0-9]{64}$ ]]
+          test "$(gh release view "v$V" --json isDraft,isPrerelease,targetCommitish --jq '[.isDraft,.isPrerelease,.targetCommitish]|@tsv')" = "$(printf 'true\tfalse\t%s' "$GITHUB_SHA")"
+          gh release download "v$V" --dir publish
+          expected=7
+          if [ "$MODE" = sign-and-publish ]; then expected=3; fi
+          test "$(ls -A publish | wc -l)" -eq "$expected"
+      - name: Sign approved files without rebuilding
+        if: inputs.mode == 'sign-and-publish'
+        env:
+          STUDIO_RELEASE_KEY: ${{ secrets.STUDIO_RELEASE_KEY }}
+        run: node .github/release/manifest.mjs sign publish "$V" "$ID"
+      - run: node .github/release/manifest.mjs verify publish "$V" "$ID"
+      - name: Add signatures and checksums
+        if: inputs.mode == 'sign-and-publish'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "v$V" publish/*.onsu publish/Studio-release.* publish/SHA256SUMS.txt
+      - name: Recheck draft, publish and verify public downloads
+        if: inputs.mode != 'verify'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh release download "v$V" --dir accepted
+          test "$(ls -A accepted | wc -l)" -eq 7
+          node .github/release/manifest.mjs verify accepted "$V" "$ID"
+          gh release edit "v$V" --draft=false --latest
+          mkdir public
+          for asset in accepted/*; do
+            name=$(basename "$asset")
+            curl -fsSL --retry 5 --retry-all-errors "https://github.com/rezonegame/OpenNovel-Studio/releases/download/v$V/$name" -o "public/$name"
+          done
+          node .github/release/manifest.mjs verify public "$V" "$ID"
