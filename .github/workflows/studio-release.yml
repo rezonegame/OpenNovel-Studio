@@ -24,7 +24,7 @@ jobs:
       V: ${{ inputs.version }}
       ID: ${{ inputs.candidate }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - name: Fetch the approved draft

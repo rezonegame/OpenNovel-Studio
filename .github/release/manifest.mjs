@@ -14,7 +14,8 @@ export function publicKey(xml) {
 export function names(v) {
   assert.match(v,/^(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})\.(0|[1-9]\d{0,7})$/);
   const prefix = "OpenNovel-Studio-"+v;
-  return [prefix+"-Windows-x64.exe",prefix+"-Portable.html","OpenNovel-Manual-"+v+".html"];
+  const legacy=/^(?:[12]\.|3\.0\.|3\.1\.0$)/.test(v);
+  return [legacy?prefix+"-Windows-x64.exe":"OpenNovel-Studio.exe",prefix+"-Portable.html","OpenNovel-Manual-"+v+".html"];
 }
 const digest = bytes => ({size:bytes.length,sha256:sha(bytes)});
 export function candidate(folder,v) {
@@ -31,7 +32,7 @@ export function processRelease(folder,v,approved,pub,signer) {
   assert.equal(id,approved,"Candidate changed since acceptance");
   assert.equal(pub.asymmetricKeyType,"rsa");
   assert.equal(pub.asymmetricKeyDetails.modulusLength,3072);
-  const exe=files[names(v)[0]], update=names(v)[0].replace(/\.exe$/,".onsu");
+  const exe=files[names(v)[0]], update="OpenNovel-Studio-"+v+"-Windows-x64.onsu";
   const meta=Buffer.from(["OpenNovelStudio","win-x64","stable",v,exe.length,sha(exe).toUpperCase()].join("|"));
   const read=name=>readFileSync(join(folder,name));
   const write=(name,data)=>writeFileSync(join(folder,name),data,{flag:"wx"});
